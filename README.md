@@ -5,10 +5,8 @@
 ---
 
 ## 📖 About Me
-- I’m currently building my data port f.
-- I’m learning advanced frontend techniques like CSS and frameworks like Vue.
-- I love MLB The Show, Satisfactory, and various JRPGs.
-- Ask me anything about computers, gaming, or programming.
+- I’m currently part of the Merit America Google Data Analytics Program, building my professional data portfolio.
+- I’m learning tools like SQL, Tableau, and R, while exploring how data tells stories and drives decisions.
 - You can reach me at **[robinkelsick@gmail.com](mailto:robinkelsick@gmail.com)** or by DMing me on GitHub.
 
 ---
