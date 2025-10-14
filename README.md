@@ -1,6 +1,6 @@
 # Hey there! I'm Robin 👋
 
-#### Aspiring Web Dev, Otaku, Gamer, and Tech Enthusiast
+#### Aspiring Data Scientist, Otaku, Gamer, and Tech Enthusiast
 
 ---
 
